@@ -201,7 +201,7 @@ description: Enterprise security experience. Practical solutions for organizatio
 
 <section class="section-block final-cta">
   <h2>Let’s make security governance clearer.</h2>
-  <p>Questions or consultation requests can be sent to <a href="mailto:technerdconsultingllc@gmail.com">technerdconsultingllc@gmail.com</a>.</p>
+  <p>Questions or consultation requests can be sent to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
   <div class="button-row">
     <a class="button button-primary" href="{{ '/request-consultation/' | relative_url }}">Request Consultation</a>
     <a class="button button-secondary" href="{{ '/services/' | relative_url }}">Explore Services</a>

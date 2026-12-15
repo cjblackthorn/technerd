@@ -10,7 +10,7 @@ Questions can be sent to TechNerd Consulting by email.
 
 ## Email
 
-[technerdconsultingllc@gmail.com](mailto:technerdconsultingllc@gmail.com)
+[{{ site.email }}](mailto:{{ site.email }})
 
 ## Notes
 
