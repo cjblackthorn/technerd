@@ -5,9 +5,15 @@
     {{ page.cta_text | default: "Remote consultation is available for scoped security governance, identity, audit readiness, risk, documentation, and practical security questions. TechNerd is currently accepting limited consultation requests." }}
   </p>
   <div class="button-row">
-    <a class="button button-primary" href="{{ page.cta_primary_url | default: '/request-consultation/' | relative_url }}">{{ page.cta_primary_label | default: "Request Consultation" }}</a>
+    {% if page.cta_primary_email %}
+      {% assign primary_url = site.email | prepend: "mailto:" %}
+    {% else %}
+      {% assign primary_url = page.cta_primary_url | default: "/request-consultation/" | relative_url %}
+    {% endif %}
+    <a class="button button-primary" href="{{ primary_url }}">{{ page.cta_primary_label | default: "Request Consultation" }}</a>
     {% unless page.hide_secondary_cta %}
-      <a class="button button-secondary" href="{{ page.cta_secondary_url | default: 'mailto:technerdconsultingllc@gmail.com' }}">{{ page.cta_secondary_label | default: "Email TechNerd" }}</a>
+      {% assign email_url = site.email | prepend: 'mailto:' %}
+      <a class="button button-secondary" href="{{ page.cta_secondary_url | default: email_url }}">{{ page.cta_secondary_label | default: "Email TechNerd" }}</a>
     {% endunless %}
   </div>
   <ul class="trust-notes" aria-label="Consultation notes">

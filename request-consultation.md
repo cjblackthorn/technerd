@@ -5,7 +5,7 @@ description: Request a TechNerd Consulting discovery conversation for cybersecur
 cta_title: Ready to send the request?
 cta_text: Include enough context to understand the need, urgency, audience or stakeholders, systems or platform involved, and desired outcome. TechNerd will respond with next steps when the request appears to fit current service areas and availability.
 cta_primary_label: Email consultation request
-cta_primary_url: mailto:technerdconsultingllc@gmail.com
+cta_primary_email: true
 cta_secondary_label: Review service packages
 cta_secondary_url: /services/packages/
 ---
@@ -62,6 +62,6 @@ If a request falls outside current service areas, TechNerd may decline it or sug
 
 Send consultation requests to:
 
-**[technerdconsultingllc@gmail.com](mailto:technerdconsultingllc@gmail.com)**
+**[{{ site.email }}](mailto:{{ site.email }})**
 
 {% include page-cta.html %}
