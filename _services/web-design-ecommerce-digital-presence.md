@@ -59,12 +59,13 @@ Experience spans business and consulting sites, personal and professional brands
 ## Current Starting Prices
 
 | Service | Starting price | Best fit |
-| --- | ---: | --- |
+| --- | --- | --- |
 | Shopify Launch | $895 | A focused, professional Shopify store using an existing theme and straightforward requirements |
 | Professional Website Launch | $1,495 | Business, professional, author, creator, nonprofit, band, or personal-brand sites with a clear standard scope |
 | Shopify Store & E-Commerce Build | $1,795 | A more complete store build with product structure, theme customization, apps, and operational guidance |
 | Custom Website Design & Development | $2,995 | A bespoke business or professional website designed around specific brand and functional requirements |
 | Advanced Web Solutions | $5,500+ | Custom integrations, portals, databases, workflow logic, advanced e-commerce, APIs, or application-like functionality |
+{: .starting-prices-table }
 
 Website care plans start at **$125 per month**. Managed website care starts at **$225 per month**. Work outside a defined package scope is generally billed at **$90 per hour** unless a proposal states otherwise.
 
